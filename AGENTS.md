@@ -1,3 +1,7 @@
+## File Naming Convention
+
+- Always follow PascalCase for file naming convention (e.g., `ChatInterface`).
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
